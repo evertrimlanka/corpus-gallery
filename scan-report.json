@@ -1,0 +1,126 @@
+[
+  {
+    "id": "animatekit",
+    "label": "AnimateKit",
+    "total": 82,
+    "eligible": 25,
+    "blocked": 57,
+    "topBlockers": [
+      [
+        "(no default export)",
+        57
+      ]
+    ],
+    "emitted": [
+      "animatekit__bounce-pop",
+      "animatekit__flip-button",
+      "animatekit__magnetic-button",
+      "animatekit__neon-wave",
+      "animatekit__orbital-spinner",
+      "animatekit__particle-burst-2",
+      "animatekit__ripple-wave",
+      "animatekit__slice-reveal",
+      "animatekit__cursor-attractor-field",
+      "animatekit__hover-reveal-list",
+      "animatekit__liquid-reveal",
+      "animatekit__magnetic-bento",
+      "animatekit__marquee-3d",
+      "animatekit__scroll-snap-list",
+      "animatekit__spotlight-card",
+      "animatekit__loader-1",
+      "animatekit__loader-2",
+      "animatekit__loader-3",
+      "animatekit__loader-3d",
+      "animatekit__loader-4",
+      "animatekit__loader-5",
+      "animatekit__circle-draw",
+      "animatekit__decrypted-text",
+      "animatekit__underline-draw",
+      "animatekit__video-text"
+    ]
+  },
+  {
+    "id": "animate-ui",
+    "label": "animate-ui",
+    "total": 189,
+    "eligible": 0,
+    "blocked": 189,
+    "topBlockers": [
+      [
+        "(no default export)",
+        121
+      ],
+      [
+        "@base-ui/react",
+        26
+      ],
+      [
+        "radix-ui",
+        21
+      ],
+      [
+        "react-aria-components",
+        17
+      ],
+      [
+        "embla-carousel-react",
+        1
+      ],
+      [
+        "embla-carousel",
+        1
+      ],
+      [
+        "input-otp",
+        1
+      ],
+      [
+        "@shadcn/react",
+        1
+      ]
+    ],
+    "emitted": []
+  },
+  {
+    "id": "shadcnio",
+    "label": "shadcn.io",
+    "total": 160,
+    "eligible": 0,
+    "blocked": 160,
+    "topBlockers": [
+      [
+        "@/registry/base",
+        101
+      ],
+      [
+        "@base-ui/react",
+        55
+      ],
+      [
+        "@ark-ui/react",
+        51
+      ],
+      [
+        "tailwind-variants",
+        29
+      ],
+      [
+        "(no default export)",
+        29
+      ],
+      [
+        "@/registry/react",
+        21
+      ],
+      [
+        "@shadcn/react",
+        2
+      ],
+      [
+        "react-day-picker",
+        1
+      ]
+    ],
+    "emitted": []
+  }
+]
